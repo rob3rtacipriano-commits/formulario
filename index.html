@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario HTML/CSS</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+   <h1>Tags para um Formulario HTML</h1> 
+   <form>
+        <label>Nome:</label>
+        <input type="text" placeholder="Digite seu nome">
+        <br><br>
+        <label>E-mail:</label>
+        <input type="email" placeholder="Digite seu email">
+        <br><br>
+        <label>Senha:</label>
+        <input type="password" placeholder="Digite sua senha">
+        <br><br>
+        <hr>
+        <h2>Linguagens Web</h2>
+        <input type="radio" name="linguagem" value="php">
+        <label>PHP</label>
+        <br><br>
+        <input type="radio" name="linguagem" value="JAVA">
+        <label>JAVA</label>
+        <br><br>
+        <input type="radio" name="linguagem" value="dados">
+        <label>Banco de Dados</label>
+        <br><br>
+        <hr>
+        <h2>Quais disciplinas você mais gosta?</h2>
+         <input type="checkbox" name="disciplina1" value="pweb">
+        <label>Programação Web</label>
+        <br><br>
+        <input type="checkbox" name="disciplina2" value="banco">
+        <label>Banco de Dados</label>
+        <br><br>
+        <input type="checkbox" name="disciplina3" value="pweb">
+        <label>Rede de Computadores</label>
+        <br><br>
+        <hr>
+        <h2>O que você acha do curso?</h2>
+        <select name="opiniao">
+            <option selected disabled value ="">Escolha uma opçao</option>
+            <option value="Excelente">Excelente</option>
+            <option value="Satisfeito">Satisfeito</option>
+            <option value="Bom">Bom</option>
+            <option value="Ruim">Ruim</option>
+            <option value="pessimo">Pessimo</option>
+        </select>
+        <hr>
+        <h2>Digite uma mensagem:</h2>
+        <textarea placeholder="Digite sua mensagem aqui" rows="15" cols="55px" ></textarea>
+        <br>
+        <input type="submit">
+   </form>
+</body>
+</html>
